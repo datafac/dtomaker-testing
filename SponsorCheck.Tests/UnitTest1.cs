@@ -9,9 +9,9 @@ namespace SponsorCheck.Tests
         [Fact]
         public void Test1()
         {
-            var obj = new MyClass1("Albert");
-
-            obj.ToString().ShouldBe("Hello, Albert!");
+            var greeter = new MyClass1("Gandalf");
+            string response = greeter.GetGreeting("Sauron");
+            response.ShouldBe("Hello Sauron, my name is Gandalf.");
         }
     }
 }
