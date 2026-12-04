@@ -28,6 +28,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Benchmarks.Tests", "Benchma
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sandbox.Generics.Models", "Sandbox.Generics.Models\Sandbox.Generics.Models.csproj", "{89DBF8C1-7BFD-4C15-8FC7-1C6518B6F768}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SponsorCheck.Tests", "SponsorCheck.Tests\SponsorCheck.Tests.csproj", "{C3C4A9F1-726F-430E-8678-BF54D3CC25E7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -62,6 +64,10 @@ Global
 		{89DBF8C1-7BFD-4C15-8FC7-1C6518B6F768}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{89DBF8C1-7BFD-4C15-8FC7-1C6518B6F768}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{89DBF8C1-7BFD-4C15-8FC7-1C6518B6F768}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3C4A9F1-726F-430E-8678-BF54D3CC25E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3C4A9F1-726F-430E-8678-BF54D3CC25E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3C4A9F1-726F-430E-8678-BF54D3CC25E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3C4A9F1-726F-430E-8678-BF54D3CC25E7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
