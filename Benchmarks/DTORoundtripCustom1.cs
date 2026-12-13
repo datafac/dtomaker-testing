@@ -60,7 +60,7 @@ namespace Benchmarks
             var orig = new TestModels.MemBlocks.Custom1();
             orig.Field1 = DayOfWeek.Thursday;
             await orig.Pack(_blobStore, ct);
-            var buffer = orig.SerializeSync();
+            var buffer = orig.Serialize();
             TestModels.MemBlocks.Custom1 copy = new TestModels.MemBlocks.Custom1(buffer);
             if (CheckValues)
             {

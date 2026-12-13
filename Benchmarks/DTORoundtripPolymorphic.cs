@@ -53,7 +53,7 @@ namespace Benchmarks
                 Height = 2.0D,
             };
             await orig.Pack(_blobStore, ct);
-            var buffer = orig.SerializeSync();
+            var buffer = orig.Serialize();
             var copy = TestModels.MemBlocks.Shape.DeserializeFrom(buffer);
             if (CheckValues && !copy.Equals(orig))
                 throw new Exception("Roundtrip values do not match");

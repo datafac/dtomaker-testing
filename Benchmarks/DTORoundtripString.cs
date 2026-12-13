@@ -98,7 +98,7 @@ namespace Benchmarks
             var orig = new TestModels.MemBlocks.StringDTO();
             orig.Field1 = GetString(Kind);
             await orig.Pack(_blobStore, ct);
-            var buffer = orig.SerializeSync();
+            var buffer = orig.Serialize();
             TestModels.MemBlocks.StringDTO copy = new TestModels.MemBlocks.StringDTO(buffer);
             if (CheckValues)
             {

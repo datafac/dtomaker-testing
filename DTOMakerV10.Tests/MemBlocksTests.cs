@@ -67,7 +67,7 @@ namespace DTOMakerV10.Tests
             sendMsg.IsFrozen().ShouldBeTrue();
 
             // act
-            var buffer = sendMsg.SerializeSync();
+            var buffer = sendMsg.Serialize();
             TMsg recdMsg = factory(buffer);
             recdMsg.ShouldNotBeNull();
             await recdMsg.UnpackAll(_blobStore, ct);
