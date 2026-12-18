@@ -56,7 +56,7 @@ namespace DTOMakerV10.Tests
 
 
         private async Task<string> Roundtrip<TValue, TMsg>(TValue value, Func<ReadOnlyMemory<byte>, TMsg> factory, Action<TMsg, TValue> setValueFunc, Func<TMsg, TValue> getValueFunc)
-            where TMsg : DTOMaker.Runtime.MemBlocks.EntityBase, IEntityBase, IPackable, IEquatable<TMsg>, new()
+            where TMsg : DTOMaker.Runtime.MemBlocks.EntityBase, IEntityBase, IPackableOld, IEquatable<TMsg>, new()
         {
             VerifyInitializer.EnsureInitialized();
 
