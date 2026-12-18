@@ -15,7 +15,7 @@
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
-		<PackageReference Include="DataFac.Template" Version="0.5.7" SponsorshipExemption="Evaluation" SponsorshipExemptionUntil="2027-01" />
+		<PackageReference Include="DataFac.Template" Version="0.5.9" SponsorshipExemption="Evaluation" SponsorshipExemptionUntil="2027-01" />
 		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
 		<PackageReference Include="Shouldly" Version="4.3.0" />
 		<PackageReference Include="xunit.runner.visualstudio" Version="4.0.2">
